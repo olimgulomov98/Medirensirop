@@ -5,22 +5,22 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
 >
     <url>
-        <loc>https://www.medirensirop.uz/</loc>
+        <loc>https://medirensirop.uz/</loc>
         <lastmod>2026-12-12T00:00:00+05:00</lastmod>
         <priority>1.00</priority>
         <image:image>
-            <image:loc>https://www.medirensirop.uz/mediren.webp</image:loc>
+            <image:loc>https://medirensirop.uz/mediren.webp</image:loc>
             <image:title>МЕДИРЕН сироп 100мл</image:title>
             <image:caption>Медирен - фитопрепарат для почек и мочевыводящих путей</image:caption>
         </image:image>
         <image:image>
-            <image:loc>https://www.medirensirop.uz/mediren-logo.svg</image:loc>
+            <image:loc>https://medirensirop.uz/mediren-logo.svg</image:loc>
             <image:title>МЕДИРЕН логотип</image:title>
             <image:caption>Медирен - Spring Pharmaceutic</image:caption>
         </image:image>
     </url>
     <url>
-        <loc>https://www.medirensirop.uz/instruction_ru.docx</loc>
+        <loc>https://medirensirop.uz/instruction_ru.docx</loc>
         <lastmod>2026-12-12T00:00:00+05:00</lastmod>
         <priority>0.80</priority>
     </url>

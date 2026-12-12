@@ -10,7 +10,7 @@ export const metadata = {
     "МЕДИРЕН® — комбинированный фитопрепарат растительного происхождения. Применяется при цистите, пиелонефрите, гломерулонефрите. Мочегонное, спазмолитическое, противовоспалительное действие. Производитель: Spring Pharmaceutic.",
   keywords:
     "медирен, медирен сироп, фитопрепарат, почки, мочевыводящие пути, цистит, пиелонефрит, Spring Pharmaceutic, МЕДИРЕН",
-  metadataBase: new URL("https://www.medirensirop.uz"),
+  metadataBase: new URL("https://medirensirop.uz"),
   alternates: {
     canonical: "/",
   },
@@ -18,7 +18,7 @@ export const metadata = {
     title: "МЕДИРЕН® сироп 100мл — фитопрепарат для почек",
     description:
       "Комбинированный фитопрепарат растительного происхождения. Мочегонное, спазмолитическое, противовоспалительное действие.",
-    url: "https://www.medirensirop.uz",
+    url: "https://medirensirop.uz",
     siteName: "МЕДИРЕН",
     images: [
       {
@@ -81,7 +81,7 @@ export default function RootLayout({ children }) {
               name: "МЕДИРЕН® сироп 100мл",
               description:
                 "Комбинированный фитопрепарат растительного происхождения, оказывает мочегонное, спазмолитическое, противовоспалительное, противомикробное действие.",
-              image: "https://www.medirensirop.uz/mediren.webp",
+              image: "https://medirensirop.uz/mediren.webp",
               brand: {
                 "@type": "Brand",
                 name: "Spring Pharmaceutic",
@@ -99,7 +99,7 @@ export default function RootLayout({ children }) {
                 telephone: "+998996942363",
                 email: "spring_pharmaceutic@gmail.com",
               },
-              url: "https://www.medirensirop.uz",
+              url: "https://medirensirop.uz",
             }),
           }}
         />

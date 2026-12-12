@@ -4,9 +4,9 @@ const videoJsonLd = {
   name: "МЕДИРЕН® (Mediren): механизм действия при инфекциях нижних мочевыводящих путей",
   description:
     "МЕДИРЕН® (MEDIREN®): механизм действия и клинические данные при инфекциях нижних мочевыводящих путей.",
-  thumbnailUrl: ["https://www.medirensirop.uz/videos/mediren.jpg"],
+  thumbnailUrl: ["https://medirensirop.uz/videos/mediren.jpg"],
   contentUrl: "https://serron.uz/videos/mediren.mp4",
-  embedUrl: "https://www.medirensirop.uz/#video",
+  embedUrl: "https://medirensirop.uz/#video",
   uploadDate: "2026-12-12T00:00:00+05:00",
   duration: "PT4M59S",
   inLanguage: "uz",
