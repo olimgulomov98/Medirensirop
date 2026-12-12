@@ -1,8 +1,27 @@
+const videoJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: "МЕДИРЕН® (Mediren): механизм действия при инфекциях нижних мочевыводящих путей",
+  description:
+    "МЕДИРЕН® (MEDIREN®): механизм действия и клинические данные при инфекциях нижних мочевыводящих путей.",
+  thumbnailUrl: ["https://medirensirop.uz/videos/mediren.jpg"],
+  contentUrl: "https://serron.uz/videos/mediren.mp4",
+  embedUrl: "https://medirensirop.uz/#video",
+  uploadDate: "2026-12-12T00:00:00+05:00",
+  duration: "PT4M59S",
+  inLanguage: "uz",
+  publisher: { "@type": "Organization", name: "Spring Pharmaceutic" },
+};
+
 
 
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
+      />
       <div className="xl:max-w-[1110px] my-0 mx-auto w-[90%]">
         <div className="h-[80px] flex items-center justify-between">
           <a href="#">
@@ -62,6 +81,27 @@ export default function Home() {
             {/*    src="/Invirep.webp"*/}
             {/*    alt="invirep, ИНВИРЕП"/>*/}
           </div>
+          <section id="video" aria-labelledby="video-heading" className="mt-8 mb-6 max-w-[800px] mx-auto">
+            <h2 id="video-heading" className="text-xl md:text-2xl text-[#0C54A0] font-semibold font-roboto mb-3">
+              Видео о препарате МЕДИРЕН®
+            </h2>
+            <video
+              className="w-full aspect-video rounded-lg bg-black"
+              controls
+              preload="none"
+              playsInline
+              poster="/videos/mediren.jpg"
+              width={1920}
+              height={1080}
+              aria-label={videoJsonLd.description}
+              data-video-title="Mediren sirop"
+            >
+              <source src="https://serron.uz/videos/mediren.mp4" type="video/mp4" />
+            </video>
+            <p className="text-slate-600 text-[13px] md:text-[14px] mt-2">
+              {videoJsonLd.description} Видео на узбекском языке.
+            </p>
+          </section>
           <h3 className="text-xl md:text-2xl mt-5 text-[#0C54A0] font-semibold font-roboto mb-3">
             ИНСТРУКЦИЯ ПО МЕДИЦИНСКОМУ ПРИМЕНЕНИЮ
           </h3>
